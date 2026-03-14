@@ -1,0 +1,55 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gb-bg: #050d14;
+  --gb-surface: #0a1828;
+  --gb-card: #0f2035;
+  --gb-border: #1a3a55;
+  --gb-green: #00e5ff;
+  --gb-green-dark: #0099bb;
+  --gb-green-light: #80f0ff;
+  --gb-yellow: #f0c030;
+  --gb-red: #ff4455;
+  --gb-blue: #2080ff;
+  --gb-text: #d0eeff;
+  --gb-muted: #4a7a99;
+  --gb-pixel: 'Press Start 2P', monospace;
+  --gb-shadow: 4px 4px 0px #000;
+  --gb-shadow-green: 4px 4px 0px #006688;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background-color: var(--gb-bg);
+  color: var(--gb-text);
+  font-family: var(--gb-pixel);
+}
+
+body {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(0, 229, 255, 0.03) 3px,
+      rgba(0, 229, 255, 0.03) 4px
+    );
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--gb-bg); }
+::-webkit-scrollbar-thumb { background: var(--gb-border); border: 2px solid var(--gb-bg); }
+
+/* Base font size boost for readability */
+html { font-size: 18px; }
+
+button {
+  font-family: var(--gb-pixel);
+  cursor: pointer;
+}
+
+input, select {
+  font-family: var(--gb-pixel);
+}
+
+a { text-decoration: none; color: inherit; }

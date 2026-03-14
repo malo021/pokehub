@@ -1,0 +1,25 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 3rem;
+}
+
+.sprite {
+  font-size: 1.5rem;
+  color: var(--gb-green);
+  animation: blink 0.8s steps(1) infinite;
+}
+
+.text {
+  font-size: 0.68rem;
+  color: var(--gb-muted);
+  letter-spacing: 2px;
+  animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

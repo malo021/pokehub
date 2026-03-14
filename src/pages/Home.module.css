@@ -1,0 +1,62 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border: 3px solid var(--gb-border);
+  border-bottom: 5px solid var(--gb-border);
+  border-right: 5px solid var(--gb-border);
+  background: var(--gb-surface);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤⬤';
+  position: absolute;
+  bottom: 0.5rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.68rem;
+  color: var(--gb-border);
+  letter-spacing: 4px;
+}
+
+.heroTitle {
+  font-size: 2rem;
+  color: var(--gb-green);
+  text-shadow: 4px 4px 0 #000, -1px -1px 0 var(--gb-green-dark);
+  letter-spacing: 4px;
+  margin-bottom: 1rem;
+}
+
+.heroSub {
+  font-size: 0.68rem;
+  color: var(--gb-yellow);
+  letter-spacing: 3px;
+  animation: blink 1.2s steps(1) infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.footer {
+  text-align: center;
+  font-size: 0.68rem;
+  color: var(--gb-border);
+  letter-spacing: 1px;
+  padding: 1rem 0 2rem;
+}

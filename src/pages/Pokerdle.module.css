@@ -1,0 +1,179 @@
+.page { display: flex; flex-direction: column; gap: 1rem; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.title { font-size: 0.8rem; color: #00e5ff; letter-spacing: 2px; }
+.scores { display: flex; gap: 1.5rem; font-size: 0.68rem; color: var(--gb-muted); }
+.val { color: var(--gb-yellow); margin-left: 0.4rem; }
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.hint {
+  font-size: 0.68rem;
+  color: var(--gb-muted);
+  letter-spacing: 1px;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--gb-border);
+  background: var(--gb-surface);
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(var(--word-len, 5), 1fr);
+  gap: 6px;
+}
+
+.cell {
+  aspect-ratio: 1;
+  max-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border: 2px solid var(--gb-border);
+  background: var(--gb-card);
+  color: var(--gb-text);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.filled  { border-color: var(--gb-green); color: var(--gb-green); background: rgba(0,229,255,0.05); }
+.correct { background: #0a7a44; border-color: #0dd870; color: #fff; }
+.present { background: #7a6000; border-color: #f0c030; color: #fff; }
+.wrong   { background: #1a2a35; border-color: #1a3a55; color: var(--gb-muted); }
+
+.shake {
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.endBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--gb-surface);
+  border: 3px solid var(--gb-border);
+  width: 100%;
+  max-width: 520px;
+}
+
+.wonText  { font-size: 0.75rem; color: var(--gb-green); letter-spacing: 2px; }
+.lostText { font-size: 0.85rem;  color: var(--gb-red);   letter-spacing: 2px; }
+
+.answerSprite {
+  width: 90px; height: 90px;
+  image-rendering: pixelated;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px var(--gb-green));
+}
+
+.btnPrimary {
+  padding: 0.85rem 1.5rem;
+  background: var(--gb-green-dark);
+  color: var(--gb-green-light);
+  border: 2px solid var(--gb-green);
+  border-bottom: 4px solid #005577;
+  border-right: 4px solid #005577;
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+.btnPrimary:hover  { background: var(--gb-green); color: #000; }
+.btnPrimary:active { transform: translate(2px,2px); border-bottom-width: 2px; border-right-width: 2px; }
+
+/* On-screen keyboard */
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.kbRow {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key {
+  min-width: 36px;
+  height: 44px;
+  padding: 0 4px;
+  background: var(--gb-card);
+  color: var(--gb-text);
+  border: 2px solid var(--gb-border);
+  border-bottom: 3px solid #000;
+  border-right: 3px solid #000;
+  font-size: 0.68rem;
+  cursor: pointer;
+  transition: all 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.key:hover   { border-color: var(--gb-green); color: var(--gb-green); }
+.key:active  { transform: translate(1px,1px); border-bottom-width: 2px; border-right-width: 2px; }
+.keyWide     { min-width: 56px; font-size: 0.58rem; }
+
+.key_correct { background: #0a7a44 !important; border-color: #0dd870 !important; color: #fff !important; }
+.key_present { background: #7a6000 !important; border-color: #f0c030 !important; color: #fff !important; }
+.key_wrong   { background: #0d1820 !important; border-color: #0d2030 !important; color: #2a5060 !important; }
+
+/* Legend */
+.legend {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  font-size: 0.58rem;
+  color: var(--gb-muted);
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--gb-border);
+  width: 100%;
+  max-width: 520px;
+  justify-content: center;
+}
+
+.legendItem { display: flex; align-items: center; gap: 0.5rem; }
+
+.legendDot {
+  display: inline-block;
+  width: 14px; height: 14px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.legendCorrect { background: #0a7a44; }
+.legendPresent { background: #7a6000; }
+.legendWrong   { background: #1a2a35; }

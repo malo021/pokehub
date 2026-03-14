@@ -1,0 +1,55 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  background: var(--gb-card);
+  border: 3px solid var(--gb-border);
+  border-bottom: 5px solid var(--gb-border);
+  border-right: 5px solid var(--gb-border);
+  border-radius: 4px;
+  transition: transform 0.1s, border-color 0.15s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent, var(--gb-green));
+}
+
+.card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--accent, var(--gb-green));
+}
+
+.card:active {
+  transform: translate(2px, 2px);
+}
+
+.icon {
+  font-size: 2rem;
+}
+
+.title {
+  font-size: 0.78rem;
+  color: var(--accent, var(--gb-green));
+  letter-spacing: 1px;
+}
+
+.desc {
+  font-size: 0.62rem;
+  color: var(--gb-muted);
+  line-height: 1.8;
+}
+
+.play {
+  font-size: 0.62rem;
+  color: var(--accent, var(--gb-green));
+  margin-top: auto;
+  letter-spacing: 2px;
+}

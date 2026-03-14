@@ -1,0 +1,33 @@
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  font-size: 0.58rem;
+  padding: 0.4rem 0.75rem;
+  background: var(--gb-card);
+  color: var(--gb-muted);
+  border: 2px solid var(--gb-border);
+  border-bottom: 3px solid var(--gb-border);
+  border-right: 3px solid var(--gb-border);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.1s;
+  letter-spacing: 0.5px;
+}
+
+.btn:hover {
+  border-color: var(--gb-green);
+  color: var(--gb-text);
+}
+
+.active {
+  background: var(--gb-green-dark) !important;
+  border-color: var(--gb-green) !important;
+  color: var(--gb-green-light) !important;
+  border-bottom: 3px solid var(--gb-green) !important;
+  border-right: 3px solid var(--gb-green) !important;
+}
