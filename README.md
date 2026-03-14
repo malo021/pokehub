@@ -8,19 +8,19 @@ A collection of Pokémon mini-games built with React. No accounts, no installs, 
 
 ## Games
 
-**Who's That Pokémon?**
+**Who's That Pokémon?** - 
 Classic silhouette guessing game. The sprite is blacked out and you have to figure out who it is. Harder than you think.
 
-**Guess by Stats**
+**Guess by Stats** - 
 You're shown a Pokémon's full stat spread — HP, Attack, Defense, everything — and you have to guess who it belongs to. Use the hints if you're stuck.
 
-**Pokérdle**
+**Pokérdle** - 
 Wordle but for Pokémon names. Six attempts, letter-by-letter feedback. Green means right letter right spot, yellow means right letter wrong spot.
 
-**Type Matchup Quiz**
+**Type Matchup Quiz** - 
 Tests your knowledge of the type chart. Weaknesses, resistances, immunities — pick the correct answer from four options.
 
-**Higher BST?**
+**Higher BST?** - 
 Two Pokémon are shown side by side. Pick the one with the higher base stat total. Sounds easy until it isn't.
 
 ---
