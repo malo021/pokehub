@@ -1,16 +1,34 @@
-# React + Vite
+# PokéHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A collection of Pokémon mini-games built with React. No accounts, no installs, just open it and play.
 
-Currently, two official plugins are available:
+**Live site:** [pokehub-lilac.vercel.app](https://pokehub-lilac.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Games
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Who's That Pokémon?**
+Classic silhouette guessing game. The sprite is blacked out and you have to figure out who it is. Harder than you think.
 
-## Expanding the ESLint configuration
+**Guess by Stats**
+You're shown a Pokémon's full stat spread — HP, Attack, Defense, everything — and you have to guess who it belongs to. Use the hints if you're stuck.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Pokérdle**
+Wordle but for Pokémon names. Six attempts, letter-by-letter feedback. Green means right letter right spot, yellow means right letter wrong spot.
+
+**Type Matchup Quiz**
+Tests your knowledge of the type chart. Weaknesses, resistances, immunities — pick the correct answer from four options.
+
+**Higher BST?**
+Two Pokémon are shown side by side. Pick the one with the higher base stat total. Sounds easy until it isn't.
+
+---
+
+## Features
+
+- All generations (Gen I through Gen VI+)
+- Gen filter on every game
+- Fully evolved only toggle on the stat and BST games
+- Score and streak tracking
+- Retro Game Boy inspired UI
