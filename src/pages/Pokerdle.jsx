@@ -37,10 +37,9 @@ export default function Pokerdle() {
 
   async function loadAnswer(g = gen) {
     setLoading(true)
-    let p
-    do { p = await fetchRandomPokemon(g) }
-    while (p.name.includes('-'))
-    setAnswer(p)
+    const p = await fetchRandomPokemon(g)
+    const cleanName = p.name.replace(/-/g, '')
+    setAnswer({ ...p, _cleanName: cleanName })
     setGuesses([])
     setCurrent('')
     setGameOver(false)
@@ -53,8 +52,8 @@ export default function Pokerdle() {
 
   function handleGenChange(g) { setGen(g); loadAnswer(g) }
 
-  const wordLen = answer ? answer.name.length : 5
-  const answerClean = answer ? answer.name : ''
+  const wordLen = answer ? answer._cleanName.length : 5
+  const answerClean = answer ? answer._cleanName : ''
 
   function addLetter(l) {
     if (gameOver || current.length >= wordLen) return
@@ -168,7 +167,7 @@ export default function Pokerdle() {
             <div className={styles.endBox}>
               {won
                 ? <div className={styles.wonText}>✓ GOT IT IN {guesses.length}!</div>
-                : <div className={styles.lostText}>✗ IT WAS {answerClean.toUpperCase()}</div>}
+                : <div className={styles.lostText}>✗ IT WAS {answer.name.toUpperCase()}</div>}
               {!won && <img src={answer.sprites?.front_default} alt={answer.name} className={styles.answerSprite} />}
               <button className={styles.btnPrimary} onClick={() => loadAnswer()}>PLAY AGAIN ▶</button>
             </div>
